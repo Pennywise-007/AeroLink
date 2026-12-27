@@ -1,0 +1,39 @@
+# Third-Party Notices and Attribution
+
+AeroLink is a clean-room Android interoperability project written in Kotlin and
+Jetpack Compose. It contains NO code copied from GPL-licensed or unlicensed
+repositories.
+
+Protocol wire constants, framing specifications, and interoperability findings
+were cross-checked against publicly documented research and MIT-licensed open-
+source projects:
+
+1. Th0rgal/qualcomm-airdrop (MIT License for app, scripts, and docs; GPL-2.0
+   kernel patches are NOT included in AeroLink)
+   https://github.com/Th0rgal/qualcomm-airdrop
+   Reference for Apple Continuity BLE AirDrop wake payload structure (0x004C,
+   type 0x05) and SM8750/WCN7851 qcacld-3.0 feasibility findings.
+
+2. BenItBuhner/AirDrop-for-Everything (MIT License)
+   https://github.com/BenItBuhner/AirDrop-for-Everything
+   Reference for AirDrop wire constants (port 8771, flags, UTIs), DVZip 64 KiB
+   block framing, POSIX newc CPIO structure, BLE wake arm shapes, and
+   operational quirks (fresh TLS connection for /Ask, AppleDouble skipping).
+
+3. brentkearney/omdrop-plugin (MIT License)
+   Reference via AirDrop-for-Everything NOTICE for /Discover, /Ask, and /Upload
+   receiver behavior and safe filename rules.
+
+Academic / GPLv3 projects studied for specification verification only (no source
+code copied or linked):
+- seemoo-lab/opendrop (GPL-3.0)
+- seemoo-lab/owl (GPL-3.0)
+
+Unlicensed research project studied for OS-permission architecture context only
+(no source code copied):
+- FeelLiao/mosey-bada (no open-source license; research-only notice)
+
+Apple, AirDrop, iPhone, and AWDL are trademarks of Apple Inc.
+Qualcomm, Snapdragon, and FastConnect are trademarks of Qualcomm Incorporated.
+iQOO, vivo, and OriginOS are trademarks of vivo Mobile Communication Co., Ltd.
+AeroLink is an independent project unaffiliated with any of the above.
