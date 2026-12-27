@@ -2,6 +2,12 @@
 
 AeroLink is a clean-room, modular Android AirDrop receiver project targeting the **iQOO Neo 11 (China `V2520A`, Snapdragon 8 Elite / SM8750, OriginOS 6, unrooted, ARM64)** with **iPhone XS** as the primary test sender.
 
+## Download APK
+
+- **Direct download:** [`AeroLink.apk` (`2.1 MB`, ARM64, `v0.1.0-alpha`)](https://github.com/Pennywise-007/AeroLink/raw/main/releases/AeroLink.apk)
+- **SHA-256:** `fb05e7bf97619055dec1f4ba7a550a9da8246d811ded3dd55ed6dbd08f36bcea` (see [`releases/SHA256SUMS.txt`](releases/SHA256SUMS.txt))
+- **Install:** Download on your phone and open it (allow **Install unknown apps** if prompted), or run `adb install AeroLink.apk`.
+
 ## Current Reality (Honest Status)
 
 - **Implemented & buildable today:**

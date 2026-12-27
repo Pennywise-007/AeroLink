@@ -11,3 +11,4 @@ captures/
 !debug.keystore
 .kotlin/
 *.apk
+!releases/AeroLink.apk
